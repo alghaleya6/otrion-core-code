@@ -2,6 +2,8 @@
 
 This repository holds the main code behind the thesis "OTRION: An OT/ICS Passive Asset Discovery & Threat Intelligence Correlation Platform" (IT8X99, Bahrain Polytechnic, 2026). It was copied from the full project on 19 December 2026.
 
+Author: Alghaleya Almahmeed (alghaleya6).
+
 OTRION listens to a copy of the traffic on an industrial network. It names the devices it hears, matches them with public vulnerability records and ranks the results. It never sends anything to a device.
 
 ## Where to find each part
